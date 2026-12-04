@@ -7,18 +7,15 @@
 A make.fun program/v1 entry: next week's horoscope for a crypto wallet,
 in one line of fifteen words.
 
-> Thursday: a kind stranger offers free money. The stars confirm: the free money is you.
+> Tuesday brings an airdrop worth four cents; moving it costs three dollars. Frame it instead.
 
-This revision replaces the round-1 airdrop-dust line (ranked 11th of
-2,324, in a neighbourhood where ranks 9, 10 and 12 were all telling the
-same airdrop joke). The new line won a blind tournament of twenty-four
-wallet-native horoscopes judged by the kit's own brief — horoscope form
-first, then the laugh, then whether it still rings painfully true —
-sweeping its groups before a variant round tightened the wording. The
-horoscope furniture is the dated prediction and the confirming stars;
-the painful truth is the stranger's "free money" DM every wallet
-receives; the punchline flips the gift into the trap: the free money
-being offered is you.
+The horoscope furniture is the dated prediction; the painful truth is
+the dust airdrop every wallet owns and cannot afford to move; the
+punchline turns the worthless asset into wall art: frame it instead.
+This line ranked 11th of 2,324 in round 1. A revision tournament on
+2026-12-04 (24 fresh angles, blind pairwise judging under the kit's
+brief, then variants) produced no challenger that beat it head-to-head
+— the best challengers lost 2–4 — so this entry stays as submitted.
 
 ## Run
 
